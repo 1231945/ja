@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Welcome to my simple calculator page!</h2>
+<p id="numbers"></p>
+<p id="s"></p>
+<p id="d"></p>
+<p id="p"></p>
+<p id="q"></p>
+<script>
+// Step 1: Get two numbers using prompt
+let x = Number(prompt("Enter the first number:"));
+let y = Number(prompt("Enter the second number:"));
+// Step 2: Perform operations
+let s = x + y;
+let d = x -y;
+let p = x*y;
+let q = x/y;
+// Step 3: Display numbers and results using document.write()
+// Display the numbers
+document.write("Numbers: " + x +" and " + y);
+document.write("<br>");
+// Display the sum
+document.write("Sum: " + s);
+
+// Step 4: Display results using innerHTML
+// Display the numbers
+document.getElementById("numbers").innerHTML =
+ "Numbers: " +  x  +" and " + y + "<br>";
+// Display the sum
+document.getElementById("s").innerHTML =
+ "Sum: " + s ;
+
+
+document.write("<br>");
+//display the difference
+document.write("Difference: " + d);
+document.getElementById("d").innerHTML =
+ "Difference: " + d ;
+
+document.write("<br>");
+// Display the product
+document.write("Product: " + p);
+document.getElementById("p").innerHTML =
+ "Product: " + p ;
+
+document.write("<br>");
+// Display the quotient
+document.write("Quotient: " + q);
+document.write("<br>");
+document.getElementById("q").innerHTML =
+ "Quotient: " + q ;
+</script>
+</body>
+</html>
